@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Testimonials | Precision Bookkeeping</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .testimonials {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .testimonial-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .testimonial-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .testimonial-card {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(52, 152, 219, 0.1);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+        }
+        
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .author-company {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        .rating {
+            color: #f39c12;
+            margin-top: 5px;
+        }
+        
+        .video-testimonials {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+        
+        .video-testimonials h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .video-testimonial {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        .video-info {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Precision Bookkeeping Services Logo">
+                <h1>Precision Bookkeeping</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="testimonials.html" class="active">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Client Testimonials</h2>
+            <p>Hear what our clients have to say about our bookkeeping services</p>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonial-intro">
+                <h2>Success Stories from Our Clients</h2>
+                <p>At Precision Bookkeeping, we measure our success by the satisfaction and achievements of our clients. Here are some stories from businesses we've helped with our bookkeeping services.</p>
+            </div>
+            
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Precision Bookkeeping transformed our financial management. Before working with them, our books were a mess and tax time was a nightmare. Now, we have clear financial insights that help us make better business decisions, and tax season is stress-free."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Robert Miller">
+                            </div>
+                            <div class="author-info">
+                                <h4>Robert Miller</h4>
+                                <div class="author-company">CEO, Miller Construction</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"As a small business owner, I was spending too much time on bookkeeping instead of growing my business. Hiring Precision Bookkeeping was one of the best decisions I've made. They're professional, accurate, and have saved me countless hours each month."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Emily Watson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Emily Watson</h4>
+                                <div class="author-company">Owner, Bloom Flower Shop</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Their attention to detail is impressive. They caught several errors in our previous bookkeeping that were costing us money. Their team is responsive, knowledgeable, and genuinely cares about the financial health of our business."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="James Peterson">
+                            </div>
+                            <div class="author-info">
+                                <h4>James Peterson</h4>
+                                <div class="author-company">Director, Peterson Technology</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"We've been working with Precision Bookkeeping for over three years now, and they've been instrumental in helping us scale our business. The financial reports they provide give us clear insights into our performance and areas for improvement."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Sandra Kim">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sandra Kim</h4>
+                                <div class="author-company">Founder, Kim's Organic Market</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Their payroll services are exceptional. We used to struggle with payroll accuracy and compliance, but since working with Precision Bookkeeping, everything runs smoothly. Our employees are always paid correctly and on time."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Thomas Wright">
+                            </div>
+                            <div class="author-info">
+                                <h4>Thomas Wright</h4>
+                                <div class="author-company">HR Manager, Wright Manufacturing</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"As a freelancer, I was overwhelmed by the financial side of my business. Precision Bookkeeping set up simple systems that make it easy to track my income and expenses. Tax time is no longer stressful, and I can focus on what I do best."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1491349174775-aaafddd81942?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Lisa Chen">
+                            </div>
+                            <div class="author-info">
+                                <h4>Lisa Chen</h4>
+                                <div class="author-company">Freelance Graphic Designer</div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-testimonials">
+        <div class="container">
+            <h2>Video Testimonials</h2>
+            <div class="video-grid">
+                <div class="video-testimonial">
+                    <div class="video-container">
+                        <!-- Replace with actual YouTube embed code when available -->
+                        <div style="width: 100%; height: 100%; background-color: #2c3e50; display: flex; align-items: center; justify-content: center; color: white;">
+                            <div style="text-align: center;">
+                                <i class="fas fa-play-circle" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                                <p>Video Testimonial</p>
+                                <p style="font-size: 0.8rem;">Client success story video would be embedded here</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>How Precision Bookkeeping Helped Our Restaurant</h3>
+                        <p>John Smith, Owner of Smith's Bistro, discusses how our services improved their financial management.</p>
+                    </div>
+                </div>
+                
+                <div class="video-testimonial">
+                    <div class="video-container">
+                        <!-- Replace with actual YouTube embed code when available -->
+                        <div style="width: 100%; height: 100%; background-color: #2c3e50; display: flex; align-items: center; justify-content: center; color: white;">
+                            <div style="text-align: center;">
+                                <i class="fas fa-play-circle" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                                <p>Video Testimonial</p>
+                                <p style="font-size: 0.8rem;">Client success story video would be embedded here</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>From Financial Chaos to Clarity</h3>
+                        <p>Maria Johnson, CEO of Johnson Consulting, shares her experience working with our team.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Join Our Satisfied Clients</h2>
+            <p>Ready to experience the benefits of professional bookkeeping services? Contact us today for a free consultation.</p>
+            <a href="contact.html" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Precision Bookkeeping Services Logo">
+                    <h3>Precision Bookkeeping</h3>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@precisionbookkeeping.com</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Precision Bookkeeping Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

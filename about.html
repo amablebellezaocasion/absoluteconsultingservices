@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ABSOlute Consulting Services</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .about-hero {
+            position: relative;
+            background-color: #2c3e50;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .about-content {
+            padding: 80px 0;
+        }
+        
+        .about-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .about-intro h2 {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .about-intro h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: #3498db;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .about-image {
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-text h3 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .about-text h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: #3498db;
+            bottom: 0;
+            left: 0;
+        }
+        
+        .values {
+            background-color: #f9f9f9;
+            padding: 80px 0;
+        }
+        
+        .values h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .values h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: #3498db;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .values-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .value-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            max-width: 300px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .value-card i {
+            font-size: 2.5rem;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="ABSOlute Consulting Services Logo">
+                <h1>ABSOlute Consulting Services</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h2>About ABSOlute Consulting Services</h2>
+            <p>We're passionate about helping businesses thrive through accurate financial management</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-intro">
+                <h2>Our Story</h2>
+                <p>Cielo Hope Isle LLC DBA ABSOlute Consulting Services was founded with a simple mission: to provide small businesses with the financial clarity they need to succeed. We understand that managing finances can be overwhelming, which is why we're dedicated to offering professional bookkeeping services that take the stress out of financial management.</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bookkeeping professionals at work">
+                </div>
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>We are a team of certified bookkeeping professionals with extensive experience across various industries. Our collective expertise allows us to provide tailored financial solutions that address the unique challenges faced by each of our clients.</p>
+                    <p>With a deep understanding of accounting principles and tax regulations, we ensure that your financial records are not only accurate but also compliant with all relevant standards and requirements.</p>
+                    <p>At ABSOlute Consulting Services, we believe in building long-term relationships with our clients based on trust, reliability, and exceptional service.</p>
+                </div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Our Approach</h3>
+                    <p>We take a collaborative approach to bookkeeping, working closely with our clients to understand their business goals and financial needs. This enables us to develop customized solutions that align with their objectives and support their growth.</p>
+                    <p>Using the latest accounting technology and best practices, we streamline financial processes to improve efficiency and provide real-time insights into your business's financial health.</p>
+                    <p>Our proactive approach means we don't just record transactions – we analyze financial data to identify trends, opportunities, and potential issues before they become problems.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Client consultation meeting">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values">
+        <div class="container">
+            <h2>Our Core Values</h2>
+            <div class="values-container">
+                <div class="value-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Integrity</h3>
+                    <p>We uphold the highest ethical standards in all our work, ensuring honesty, transparency, and confidentiality in every client relationship.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-check-double"></i>
+                    <h3>Accuracy</h3>
+                    <p>We're committed to delivering precise, error-free financial records that you can rely on for making important business decisions.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Partnership</h3>
+                    <p>We view ourselves as an extension of your team, collaborating closely to support your financial success and business growth.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Innovation</h3>
+                    <p>We continuously explore new technologies and methodologies to improve our services and deliver greater value to our clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Contact us today to schedule a free consultation and learn how we can help with your bookkeeping needs.</p>
+            <a href="contact.html" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="ABSOlute Consulting Services Logo">
+                    <h3>ABSOlute Consulting Services</h3>
+                    <p class="footer-tagline">Cielo Hope Isle LLC DBA ABSOlute Consulting Services</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@absoluteconsulting.com</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Cielo Hope Isle LLC DBA ABSOlute Consulting Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
